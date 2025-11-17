@@ -1,0 +1,12 @@
+collection->cleaning->exploratory data analysis->model building->model deployment
+
+Data engineers
+        Data Analysts
+              ML engineers
+        Data Scientists
+
+EDA
+1. Univariate :analyse 1 variable
+2. Bivariat: studies relation between 2 variables
+3. Multivariate : between multiple variable
+
